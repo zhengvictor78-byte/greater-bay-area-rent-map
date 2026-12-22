@@ -2,6 +2,8 @@
 
 一张尽量把地图还给地图的粤港澳大湾区房租工具：**区县/镇街/堂区租金 + 地铁 + 城际 + 机场**。纯静态页面，不需要后端。
 
+**在线版：** <https://zhengvictor78-byte.github.io/greater-bay-area-rent-map/>（GitHub Pages）
+
 ![大湾区房租地图 0.5 首页](docs/preview.png)
 
 ![深圳地铁1号线：左侧为全部站名，地图上显示所有站点名并保留站点所在区县](docs/preview-city.png)
