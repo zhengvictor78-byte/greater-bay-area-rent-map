@@ -1,0 +1,54 @@
+{
+  "hongkong": {
+    "key": "hongkong",
+    "name": "香港特别行政区",
+    "short": "香港",
+    "average": 367.2,
+    "sourceName": "香港置业研究稿（引美联租金走势图）",
+    "sourceUrl": "https://www.hkp.com.hk/zh-hk/property-news/%E7%A0%94%E7%A9%B6%E7%A8%BF/%E9%A6%99%E6%B8%AF%E4%BD%8F%E5%AE%85%E7%A7%9F%E9%87%91%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E9%AB%98-%E9%82%8A%E5%8D%80%E4%BB%B2%E6%8A%B5%E7%A7%9F%EF%BC%9F/",
+    "displayPeriod": "2025 年 7 月",
+    "rentNote": "2025 年 7 月平均实用呎租折算",
+    "dataNote": "原报道为 2025 年 7 月平均实用呎租（港元）。1 平方英尺=0.092903㎡，按 1 HKD=0.857106 CNY（2026-12-22）折算。部分区为报道子区的简单平均，黄大仙区用九龙平均；不是差估署的官方分区租金。",
+    "rows": [
+      {"name": "中西区", "rent": 491.7, "rawHkdPerSqft": 53.3},
+      {"name": "湾仔区", "rent": 556.3, "rawHkdPerSqft": 60.3},
+      {"name": "东区", "rent": 395.8, "rawHkdPerSqft": 42.9},
+      {"name": "南区", "rent": 380.1, "rawHkdPerSqft": 41.2},
+      {"name": "油尖旺区", "rent": 459.4, "rawHkdPerSqft": 49.8},
+      {"name": "深水埗区", "rent": 410.5, "rawHkdPerSqft": 44.5},
+      {"name": "九龙城区", "rent": 430.2, "rawHkdPerSqft": 46.6},
+      {"name": "黄大仙区", "rent": 391.2, "rawHkdPerSqft": 42.4},
+      {"name": "观塘区", "rent": 350.6, "rawHkdPerSqft": 38.0},
+      {"name": "荃湾区", "rent": 357.0, "rawHkdPerSqft": 38.7},
+      {"name": "屯门区", "rent": 292.5, "rawHkdPerSqft": 31.7},
+      {"name": "元朗区", "rent": 264.8, "rawHkdPerSqft": 28.7},
+      {"name": "北区", "rent": 300.8, "rawHkdPerSqft": 32.6},
+      {"name": "大埔区", "rent": 318.3, "rawHkdPerSqft": 34.5},
+      {"name": "沙田区", "rent": 384.3, "rawHkdPerSqft": 41.7},
+      {"name": "西贡区", "rent": 326.6, "rawHkdPerSqft": 35.4},
+      {"name": "葵青区", "rent": 341.4, "rawHkdPerSqft": 37.0},
+      {"name": "离岛区", "rent": 310.0, "rawHkdPerSqft": 33.6}
+    ]
+  },
+  "macau": {
+    "key": "macau",
+    "name": "澳门特别行政区",
+    "short": "澳门",
+    "average": 116.5,
+    "sourceName": "澳门统计暨普查局《租金统计》2025 年第 3 季",
+    "sourceUrl": "https://www.dsec.gov.mo/getAttachment/91880922-b171-4e12-81e1-3589331a4f75/SC_ER_FR_2025_Q3.aspx",
+    "displayPeriod": "2025 年第 3 季",
+    "rentNote": "2025 年第 3 季平均实用面积租金",
+    "dataNote": "官方为部分统计分区的平均租金（澳门元/㎡实用面积/月），本图用代表分区的值映射到堂区：花地玛堂区、大堂区取区内分区简单平均；望德堂区用澳门半岛平均，路氹填海区用氹仔平均。按 1 MOP=0.832141 CNY（2026-12-22）折算。",
+    "rows": [
+      {"name": "花地玛堂区", "rent": 122.1},
+      {"name": "花王堂区", "rent": 100.7},
+      {"name": "望德堂区", "rent": 114.8},
+      {"name": "大堂区", "rent": 111.5},
+      {"name": "风顺堂区", "rent": 107.3},
+      {"name": "嘉模堂区", "rent": 118.2},
+      {"name": "路凼填海区", "rent": 115.7},
+      {"name": "圣方济各堂区", "rent": 127.3}
+    ]
+  }
+}

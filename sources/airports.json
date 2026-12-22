@@ -1,0 +1,12 @@
+{
+  "source": "OurAirports / OpenStreetMap airport coordinates (WGS-84)",
+  "items": [
+    {"name": "广州白云国际机场", "iata": "CAN", "city": "广州", "lat": 23.3925, "lng": 113.2989},
+    {"name": "深圳宝安国际机场", "iata": "SZX", "city": "深圳", "lat": 22.6393, "lng": 113.8107},
+    {"name": "珠海金湾机场", "iata": "ZUH", "city": "珠海", "lat": 22.0064, "lng": 113.3764},
+    {"name": "佛山沙堤机场", "iata": "FUO", "city": "佛山", "lat": 23.0833, "lng": 113.0708},
+    {"name": "惠州平潭机场", "iata": "HUZ", "city": "惠州", "lat": 23.0491, "lng": 114.6004},
+    {"name": "香港国际机场", "iata": "HKG", "city": "香港", "lat": 22.3080, "lng": 113.9185},
+    {"name": "澳门国际机场", "iata": "MFM", "city": "澳门", "lat": 22.1496, "lng": 113.5915}
+  ]
+}

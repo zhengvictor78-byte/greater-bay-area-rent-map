@@ -1,0 +1,6 @@
+.edge-*/
+.work/
+.tmpdata/
+.shots/
+__pycache__/
+*.pyc

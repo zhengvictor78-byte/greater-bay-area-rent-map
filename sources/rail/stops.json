@@ -1,0 +1,2314 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T14:21:46Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1669426966,
+  "lat": 22.7539701,
+  "lon": 113.3071457,
+  "tags": {
+    "alt_name": "容桂站;容桂火车站;Ronggui Railway Station",
+    "name": "容桂",
+    "name:en": "Ronggui",
+    "name:zh": "容桂",
+    "name:zh-Latn-pinyin": "Róngguì",
+    "operator": "中国铁路广州局集团有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2936895090,
+  "lat": 22.1410194,
+  "lon": 113.5396497,
+  "tags": {
+    "alt_name": "横琴站;横琴火车站;Hengqin Railway Station",
+    "designation": "Zhuhai Airport Intercity Railway",
+    "int_name": "Henqin",
+    "name": "横琴",
+    "name:en": "Hengqin",
+    "name:zh": "横琴",
+    "name:zh-Latn-pinyin": "Hengqin",
+    "operator": "中国铁路广州局集团有限公司",
+    "platforms": "2",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q98353920",
+    "wikipedia": "zh:橫琴站 (珠海)"
+  }
+},
+{
+  "type": "node",
+  "id": 2936895092,
+  "lat": 22.1845031,
+  "lon": 113.5225083,
+  "tags": {
+    "alt_name": "湾仔站",
+    "alt_name:en": "湾仔火车站;Wanzai Railway Station",
+    "alt_name:zh": "湾仔站",
+    "description": "珠机城际铁路未启用的地下车站",
+    "designation": "Zhuhai Airport Intercity Railway",
+    "disused:railway": "station",
+    "int_name": "Wanzai",
+    "name": "湾仔",
+    "name:en": "Wanzai",
+    "name:zh": "湾仔",
+    "name:zh-Hans": "湾仔",
+    "name:zh-Hant": "灣仔",
+    "name:zh-Latn-pinyin": "Wanzai",
+    "note": "使用lifecycle prefix而非在name中使用文字描述来表述车站停运状态。参见 https://wiki.openstreetmap.org/wiki/Lifecycle_prefix",
+    "operator": "中国铁路广州局集团有限公司",
+    "platforms": "2",
+    "train": "yes",
+    "wikidata": "Q24834970",
+    "wikipedia": "zh:湾仔站 (珠海)"
+  }
+},
+{
+  "type": "node",
+  "id": 2936895093,
+  "lat": 22.1979405,
+  "lon": 113.5292140,
+  "tags": {
+    "alt_name": "湾仔北站;Wanzai North;Wanzai North Railway Station;Wanzaibei Railway Station",
+    "description": "2024年7月1日起，湾仔北站恢复运营",
+    "designation": "Zhuhai Airport Intercity Railway",
+    "int_name": "Wanzai Bei",
+    "name": "湾仔北",
+    "name:en": "Wanzaibei",
+    "name:zh": "湾仔北",
+    "name:zh-Latn-pinyin": "Wanzai Bei",
+    "operator": "中国铁路广州局集团有限公司",
+    "platforms": "2",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q98446029",
+    "wikipedia": "zh:湾仔北站"
+  }
+},
+{
+  "type": "node",
+  "id": 2936895096,
+  "lat": 22.1755454,
+  "lon": 113.5156966,
+  "tags": {
+    "alt_name": "十字门火车站;十字门站",
+    "alt_name:en": "Shizimen Railway Station",
+    "alt_name:zh": "十字门火车站;十字门站",
+    "designation": "Zhuhai Airport Intercity Railway",
+    "int_name": "Shizimen",
+    "name": "十字门",
+    "name:en": "Shizimen",
+    "name:zh": "十字门",
+    "name:zh-Hans": "十字门",
+    "name:zh-Hant": "十字門",
+    "name:zh-Latn-pinyin": "Shizimen",
+    "operator": "中国铁路广州局集团有限公司",
+    "platforms": "2",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q98446047"
+  }
+},
+{
+  "type": "node",
+  "id": 2936898101,
+  "lat": 22.1641322,
+  "lon": 113.5284640,
+  "tags": {
+    "alt_name": "横琴北站;Hengqin North;Hengqin North Railway Station;Hengqinbei Railway Station",
+    "description": "珠机城际铁路的地下车站，2024年2月26日起暂停运营",
+    "designation": "Zhuhai Airport Intercity Railway",
+    "disused:railway": "station",
+    "end_date": "2024-02-26",
+    "name": "横琴北",
+    "name:en": "Hengqinbei",
+    "name:zh": "横琴北",
+    "note": "使用lifecycle prefix而非在name中使用文字描述来表述车站停运状态。参见 https://wiki.openstreetmap.org/wiki/Lifecycle_prefix",
+    "operator": "中国铁路广州局集团有限公司",
+    "platforms": "2",
+    "train": "yes",
+    "wikidata": "Q98445931",
+    "wikipedia": "zh:橫琴北站"
+  }
+},
+{
+  "type": "node",
+  "id": 3677030154,
+  "lat": 22.9914143,
+  "lon": 113.2640375,
+  "tags": {
+    "alt_name": "广州南站;Guangzhou South;Guangzhou South Railway Station;Guangzhounan Railway Station",
+    "name": "广州南",
+    "name:en": "Guangzhounan",
+    "name:zh": "广州南",
+    "operator": "中国铁路广州局集团有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "65848",
+    "train": "yes",
+    "wikidata": "Q1073420",
+    "wikipedia": "zh:广州南站"
+  }
+},
+{
+  "type": "node",
+  "id": 3677430195,
+  "lat": 23.1126949,
+  "lon": 114.4125411,
+  "tags": {
+    "alt_name": "云山站;云山火车站;Yunshan Railway Station",
+    "name": "云山",
+    "name:en": "Yunshan",
+    "name:zh": "云山",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "7322",
+    "start_date": "2016-03-30",
+    "station": "suburban",
+    "train": "yes",
+    "wikidata": "Q15907890",
+    "wikipedia": "zh:云山站 (中国)"
+  }
+},
+{
+  "type": "node",
+  "id": 3693383858,
+  "lat": 23.0890524,
+  "lon": 114.3958371,
+  "tags": {
+    "alt_name": "西湖东站;Xihu East;Xihu East Railway Station;Xihudong Railway Station",
+    "name": "西湖东",
+    "name:en": "Xihudong",
+    "name:zh": "西湖东",
+    "network": "珠三角城际轨道",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "7321",
+    "start_date": "2016-03-30",
+    "station": "suburban",
+    "train": "yes",
+    "wikidata": "Q15907890"
+  }
+},
+{
+  "type": "node",
+  "id": 4740080193,
+  "lat": 23.3857638,
+  "lon": 113.2980760,
+  "tags": {
+    "name": "白云机场南",
+    "name:en": "Baiyun Airport South",
+    "name:zh": "白云机场南",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4740080195,
+  "lat": 23.3671238,
+  "lon": 113.3147141,
+  "tags": {
+    "alt_name": "白云机场东（T3）",
+    "alt_name:en": "Baiyun Airport East(T3)",
+    "alt_name:zh": "白云机场东（T3）",
+    "int_name": "Baiyunjichangdong",
+    "name": "白云机场东",
+    "name:en": "Baiyun Airport East",
+    "name:zh": "白云机场东",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4742584040,
+  "lat": 23.1613209,
+  "lon": 113.3767563,
+  "tags": {
+    "alt_name": "智慧城",
+    "alt_name:zh": "智慧城",
+    "name": "岑村",
+    "name:en": "Cencun",
+    "name:zh": "岑村",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4991684135,
+  "lat": 22.9611685,
+  "lon": 113.8920806,
+  "tags": {
+    "alt_name": "松山湖北站;Songshanhu North;Songshanhu North Railway Station;Songshanhubei Railway Station",
+    "name": "松山湖北",
+    "name:en": "Songshanhubei",
+    "name:zh": "松山湖北",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2017-12-28",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q54554412",
+    "wikipedia": "zh:松山湖北站"
+  }
+},
+{
+  "type": "node",
+  "id": 5652318543,
+  "lat": 23.2205097,
+  "lon": 112.8405188,
+  "tags": {
+    "alt_name": "云东海站;云东海火车站;Yundonghai Railway Station",
+    "name": "云东海",
+    "name:en": "Yundonghai",
+    "name:zh": "云东海",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q28415070"
+  }
+},
+{
+  "type": "node",
+  "id": 5652369240,
+  "lat": 23.1133832,
+  "lon": 112.5083491,
+  "tags": {
+    "alt_name": "端州站;端州火车站;Duanzhou Railway Station",
+    "name": "端州",
+    "name:en": "Duanzhou",
+    "name:zh": "端州",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5652369262,
+  "lat": 23.2731227,
+  "lon": 112.7493259,
+  "tags": {
+    "alt_name": "四会站;四会火车站;Sihui Railway Station",
+    "name": "四会",
+    "name:en": "Sihui",
+    "name:zh": "四会",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q16220509"
+  }
+},
+{
+  "type": "node",
+  "id": 6164244012,
+  "lat": 23.0087456,
+  "lon": 114.3218713,
+  "tags": {
+    "alt_name": "仲恺站;仲恺火车站;Zhongkai Railway Station",
+    "name": "陈江南",
+    "name:en": "Chenjiangnan",
+    "name:zh": "陈江南",
+    "note": "根据2021年《国铁集团关于公布赣州至深圳高速铁路有关名称的通知》，仲恺站将于2021年9月30日正式更名为陈江南站，届时，“仲恺站”名称转移至京港高速铁路潼侨镇境内客运站。",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "7318",
+    "start_date": "2016-03-30",
+    "train": "yes",
+    "wikidata": "Q15907890"
+  }
+},
+{
+  "type": "node",
+  "id": 6164244049,
+  "lat": 22.9817700,
+  "lon": 114.2248548,
+  "tags": {
+    "alt_name": "沥林北站;Lilin North;Lilin North Railway Station;Lilinbei Railway Station",
+    "name": "沥林北",
+    "name:en": "Lilinbei",
+    "name:zh": "沥林北",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "7317",
+    "start_date": "2016-03-30",
+    "train": "yes",
+    "wikidata": "Q15907890"
+  }
+},
+{
+  "type": "node",
+  "id": 6164592089,
+  "lat": 22.9692197,
+  "lon": 114.1515158,
+  "tags": {
+    "alt_name": "银瓶站;银瓶火车站;Yinping Railway Station",
+    "name": "银瓶",
+    "name:en": "Yinping",
+    "name:zh": "银瓶",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2016-03-30",
+    "train": "yes",
+    "wikidata": "Q15907890"
+  }
+},
+{
+  "type": "node",
+  "id": 6164592109,
+  "lat": 23.0659300,
+  "lon": 114.3896876,
+  "tags": {
+    "alt_name": "龙丰站;龙丰火车站;Longfeng Railway Station",
+    "name": "龙丰",
+    "name:en": "Longfeng",
+    "name:zh": "龙丰",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "7320",
+    "start_date": "2016-03-30",
+    "train": "yes",
+    "wikidata": "Q15907890"
+  }
+},
+{
+  "type": "node",
+  "id": 6165448992,
+  "lat": 22.9607253,
+  "lon": 114.1001335,
+  "tags": {
+    "alt_name": "樟木头东站;Zhangmutou East;Zhangmutou East Railway Station;Zhangmutoudong Railway Station",
+    "name": "樟木头东",
+    "name:en": "Zhangmutoudong",
+    "name:zh": "樟木头东",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2016-03-30",
+    "train": "yes",
+    "wikidata": "Q15907890"
+  }
+},
+{
+  "type": "node",
+  "id": 6165855572,
+  "lat": 22.9650597,
+  "lon": 114.0354609,
+  "tags": {
+    "alt_name": "常平东站;Changping East;Changping East Railway Station;Changpingdong Railway Station",
+    "name": "常平东",
+    "name:en": "Changpingdong",
+    "name:zh": "常平东",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2016-03-30",
+    "train": "yes",
+    "wikidata": "Q24841583"
+  }
+},
+{
+  "type": "node",
+  "id": 6169134981,
+  "lat": 23.1563568,
+  "lon": 112.9660265,
+  "tags": {
+    "alt_name": "狮山北站;Shishan North;Shishan North Railway Station;Shishanbei Railway Station",
+    "name": "狮山北",
+    "name:en": "Shishanbei",
+    "name:zh": "狮山北",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q28415071"
+  }
+},
+{
+  "type": "node",
+  "id": 6169134982,
+  "lat": 23.2563323,
+  "lon": 112.8071078,
+  "tags": {
+    "alt_name": "大旺站;大旺火车站;Dawang Railway Station",
+    "name": "大旺",
+    "name:en": "Dawang",
+    "name:zh": "大旺",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6169449259,
+  "lat": 23.0326635,
+  "lon": 114.3610058,
+  "tags": {
+    "alt_name": "惠环站;惠环火车站;Huihuan Railway Station",
+    "name": "惠环",
+    "name:en": "Huihuan",
+    "name:zh": "惠环",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "7319",
+    "start_date": "2016-03-30",
+    "train": "yes",
+    "wikidata": "Q15907890"
+  }
+},
+{
+  "type": "node",
+  "id": 6289527417,
+  "lat": 22.9974345,
+  "lon": 113.7404499,
+  "tags": {
+    "alt_name": "西平西站;Xiping West;Xiping West Railway Station;Xipingxi Railway Station",
+    "construction": "station",
+    "name": "西平西",
+    "name:en": "Xipingxi",
+    "name:zh": "西平西",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2017-12-28",
+    "train": "yes",
+    "wikidata": "Q15907890"
+  }
+},
+{
+  "type": "node",
+  "id": 6289527611,
+  "lat": 22.9920130,
+  "lon": 113.8463214,
+  "tags": {
+    "alt_name": "寮步站;寮步火车站;Liaobu Railway Station",
+    "name": "寮步",
+    "name:en": "Liaobu",
+    "name:zh": "寮步",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2017-12-28",
+    "train": "yes",
+    "wikidata": "Q15907890"
+  }
+},
+{
+  "type": "node",
+  "id": 6289527666,
+  "lat": 22.9570397,
+  "lon": 113.9437471,
+  "tags": {
+    "alt_name": "大朗镇站;大朗镇火车站;Dalangzhen Railway Station",
+    "name": "大朗镇",
+    "name:en": "Dalangzhen",
+    "name:zh": "大朗镇",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2017-12-28",
+    "train": "yes",
+    "wikidata": "Q15907890"
+  }
+},
+{
+  "type": "node",
+  "id": 6961702890,
+  "lat": 23.1766514,
+  "lon": 112.5819817,
+  "tags": {
+    "alt_name": "鼎湖山站;鼎湖山火车站;Dinghushan Railway Station",
+    "name": "鼎湖山",
+    "name:en": "Dinghushan",
+    "name:zh": "鼎湖山",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q28410415"
+  }
+},
+{
+  "type": "node",
+  "id": 7056577695,
+  "lat": 23.0115755,
+  "lon": 113.6207538,
+  "tags": {
+    "alt_name": "东莞西站;Dongguan West;Dongguan West Railway Station;Dongguanxi Railway Station",
+    "name": "东莞西",
+    "name:en": "Dongguanxi",
+    "name:zh": "东莞西",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2019-12-25",
+    "train": "yes",
+    "wikidata": "Q78710496",
+    "wikipedia": "zh:东莞西站"
+  }
+},
+{
+  "type": "node",
+  "id": 7056577706,
+  "lat": 22.6243010,
+  "lon": 113.8059123,
+  "tags": {
+    "name": "深圳机场",
+    "name:en": "Shenzhen Airport",
+    "name:zh": "深圳机场",
+    "name:zh-Hans": "深圳机场",
+    "name:zh-Hant": "深圳機場",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "22990",
+    "train": "yes",
+    "wikidata": "Q57972951"
+  }
+},
+{
+  "type": "node",
+  "id": 7063140834,
+  "lat": 23.0787918,
+  "lon": 113.6163188,
+  "tags": {
+    "name": "中堂",
+    "name:en": "Zhongtang",
+    "name:zh": "中堂",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7063140835,
+  "lat": 23.0393601,
+  "lon": 113.6229630,
+  "tags": {
+    "name": "望牛墩",
+    "name:en": "Wangniudun",
+    "name:zh": "望牛墩",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7063140880,
+  "lat": 22.9831774,
+  "lon": 113.6126862,
+  "tags": {
+    "name": "洪梅",
+    "name:en": "Hongmei",
+    "name:zh": "洪梅",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q86728382",
+    "wikipedia": "zh:洪梅站"
+  }
+},
+{
+  "type": "node",
+  "id": 7063140902,
+  "lat": 22.9002372,
+  "lon": 113.6466044,
+  "tags": {
+    "name": "厚街",
+    "name:en": "Houjie",
+    "name:zh": "厚街",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7063140905,
+  "lat": 22.8618783,
+  "lon": 113.6665487,
+  "tags": {
+    "alt_name": "虎门北站;Humen North;Humen North Railway Station;Humenbei Railway Station",
+    "name": "虎门北",
+    "name:en": "Humenbei",
+    "name:zh": "虎门北",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q83365647"
+  }
+},
+{
+  "type": "node",
+  "id": 7063140906,
+  "lat": 22.8313929,
+  "lon": 113.6883564,
+  "tags": {
+    "name": "虎门东",
+    "name:en": "Humendong",
+    "name:zh": "虎门东",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7063140911,
+  "lat": 22.7882437,
+  "lon": 113.7240765,
+  "tags": {
+    "name": "长安西",
+    "name:en": "Chang'anxi",
+    "name:zh": "长安西",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7063140961,
+  "lat": 22.7817966,
+  "lon": 113.7588925,
+  "tags": {
+    "name": "长安",
+    "name:en": "Chang'an",
+    "name:zh": "长安",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q79447566"
+  }
+},
+{
+  "type": "node",
+  "id": 7063140962,
+  "lat": 22.7363592,
+  "lon": 113.7882189,
+  "tags": {
+    "name": "沙井西",
+    "name:en": "Shajingxi",
+    "name:zh": "沙井西",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q79447558"
+  }
+},
+{
+  "type": "node",
+  "id": 7063140991,
+  "lat": 22.6928022,
+  "lon": 113.7844909,
+  "tags": {
+    "name": "福海西",
+    "name:en": "Fuhaixi",
+    "name:zh": "福海西",
+    "name:zh-Hans": "福海西",
+    "name:zh-Hant": "福海西",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q79447580"
+  }
+},
+{
+  "type": "node",
+  "id": 7063253906,
+  "lat": 22.6538130,
+  "lon": 113.7926164,
+  "tags": {
+    "name": "深圳机场北",
+    "name:en": "Shenzhen Airport North",
+    "name:zh": "深圳机场北",
+    "name:zh-Hans": "深圳机场北",
+    "name:zh-Hant": "深圳機場北",
+    "network": "广东城际",
+    "network:wikidata": "Q104443987",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "22988",
+    "train": "yes",
+    "wikidata": "Q79190159"
+  }
+},
+{
+  "type": "node",
+  "id": 7101114420,
+  "lat": 22.9752531,
+  "lon": 113.9979563,
+  "tags": {
+    "alt_name": "常平南站;Changping South;Changping South Railway Station;Changpingnan Railway Station",
+    "name": "常平南",
+    "name:en": "Changpingnan",
+    "name:zh": "常平南",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2017-12-28",
+    "train": "yes",
+    "wikidata": "Q15907890",
+    "wikipedia": "zh:常平南站"
+  }
+},
+{
+  "type": "node",
+  "id": 7249634471,
+  "lat": 22.5609488,
+  "lon": 113.3769741,
+  "tags": {
+    "alt_name": "中山北站;Zhongshan North;Zhongshan North Railway Station;Zhongshanbei Railway Station",
+    "name": "中山北",
+    "name:en": "Zhongshanbei",
+    "operator": "中国铁路广州局集团有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7453106321,
+  "lat": 23.0847101,
+  "lon": 112.4458361,
+  "tags": {
+    "alt_name": "肇庆站;肇庆火车站;Zhaoqing Railway Station",
+    "name": "肇庆",
+    "name:en": "Zhaoqing",
+    "name:zh": "肇庆",
+    "operator": "中国铁路广州局集团有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "24113;23857",
+    "train": "yes",
+    "wikidata": "Q8070610",
+    "wikipedia": "zh:肇庆站"
+  }
+},
+{
+  "type": "node",
+  "id": 7706970417,
+  "lat": 23.0820313,
+  "lon": 113.0283380,
+  "tags": {
+    "alt_name": "佛山西站;Foshan West;Foshan West Railway Station;Foshanxi Railway Station",
+    "name": "佛山西",
+    "name:en": "Foshanxi",
+    "name:zh": "佛山西",
+    "operator": "中国铁路广州局集团有限公司;广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2017-8-18",
+    "train": "yes",
+    "wikidata": "Q9388554"
+  }
+},
+{
+  "type": "node",
+  "id": 7710011708,
+  "lat": 22.9524868,
+  "lon": 113.2571916,
+  "tags": {
+    "alt_name": "碧江站;碧江火车站;Bijiang Railway Station",
+    "name": "碧江",
+    "name:en": "Bijiang",
+    "operator": "中国铁路广州局集团有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q4907220",
+    "wikipedia": "zh:碧江站"
+  }
+},
+{
+  "type": "node",
+  "id": 7710011709,
+  "lat": 22.9180045,
+  "lon": 113.2586145,
+  "tags": {
+    "alt_name": "北滘站;北滘火车站;Beijiao Railway Station",
+    "name": "北滘",
+    "name:en": "Beijiao",
+    "operator": "中国铁路广州局集团有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q4881090"
+  }
+},
+{
+  "type": "node",
+  "id": 7710011710,
+  "lat": 22.8776888,
+  "lon": 113.2713725,
+  "tags": {
+    "alt_name": "顺德站;顺德火车站;Shunde Railway Station",
+    "name": "顺德",
+    "name:en": "Shunde",
+    "name:zh-Latn-pinyin": "Shùndé",
+    "operator": "中国铁路广州局集团有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q7505049"
+  }
+},
+{
+  "type": "node",
+  "id": 7710011711,
+  "lat": 22.8253841,
+  "lon": 113.3143817,
+  "tags": {
+    "alt_name": "顺德学院站;顺德学院火车站;Shundexueyuan Railway Station",
+    "name": "顺德学院",
+    "name:en": "Shundexueyuan",
+    "name:zh": "顺德学院",
+    "name:zh-Latn-pinyin": "Shùndé xuéyuàn",
+    "operator": "中国铁路广州局集团有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2013-02-01",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q7505040"
+  }
+},
+{
+  "type": "node",
+  "id": 7710011712,
+  "lat": 22.7157760,
+  "lon": 113.3034906,
+  "tags": {
+    "alt_name": "南头站;南头火车站;Nantou Railway Station",
+    "name": "南头",
+    "name:en": "Nantou",
+    "name:zh": "南头",
+    "name:zh-Latn-pinyin": "Nántóu",
+    "operator": "中国铁路广州局集团有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q6964352"
+  }
+},
+{
+  "type": "node",
+  "id": 7710011713,
+  "lat": 22.2180959,
+  "lon": 113.5439406,
+  "tags": {
+    "alt_name": "珠海站;珠海火车站;Zhuhai Railway Station",
+    "int_name": "Zhuhai",
+    "name": "珠海",
+    "name:be": "Чжухай",
+    "name:de": "Zhuhai",
+    "name:en": "Zhuhai",
+    "name:et": "Zhuhai",
+    "name:fr": "Zhuhai",
+    "name:hi": "झुहाई",
+    "name:ja": "珠海",
+    "name:nan": "Chu-hái",
+    "name:pt": "Zhuhai",
+    "name:ru": "Чжухай",
+    "name:uk": "Чжухай",
+    "name:vi": "Chu Hải",
+    "name:yue-Latn": "Zyuhoi",
+    "name:zh": "珠海",
+    "name:zh-Hans": "珠海",
+    "name:zh-Hant": "珠海",
+    "name:zh-Latn-pinyin": "Zhūhǎi",
+    "operator": "中国铁路广州局集团有限公司",
+    "platforms": "4",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "65948",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q8071212"
+  }
+},
+{
+  "type": "node",
+  "id": 7710011714,
+  "lat": 22.2373748,
+  "lon": 113.5205738,
+  "tags": {
+    "abandoned:railway": "station",
+    "alt_name": "前山站;前山火车站;Qianshan Railway Station",
+    "end_date": "2020-02-19",
+    "int_name": "Qiánshān",
+    "name": "前山",
+    "name:en": "Qianshan",
+    "name:zh": "前山",
+    "name:zh-Latn-pinyin": "Qiánshān",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2012-12-31",
+    "train": "yes",
+    "wikidata": "Q7267647",
+    "wikipedia": "zh:前山站 (中国)"
+  }
+},
+{
+  "type": "node",
+  "id": 7710011715,
+  "lat": 22.2713963,
+  "lon": 113.5103774,
+  "tags": {
+    "alt_name": "明珠站;明珠火车站;Mingzhu Railway Station",
+    "name": "明珠",
+    "name:en": "Mingzhu",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q6864863"
+  }
+},
+{
+  "type": "node",
+  "id": 7710011716,
+  "lat": 22.3659329,
+  "lon": 113.5463592,
+  "tags": {
+    "alt_name": "唐家湾站;唐家湾火车站;Tangjiawan Railway Station",
+    "name": "唐家湾",
+    "name:en": "Tangjiawan",
+    "opening_hours": "06:40-21:50",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "65939",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q7682990",
+    "wikipedia": "zh:唐家湾站"
+  }
+},
+{
+  "type": "node",
+  "id": 7710011717,
+  "lat": 22.4037481,
+  "lon": 113.5468823,
+  "tags": {
+    "alt_name": "珠海北站;Zhuhai North;Zhuhai North Railway Station;Zhuhaibei Railway Station",
+    "name": "珠海北",
+    "name:en": "Zhuhaibei",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7710011718,
+  "lat": 22.4891049,
+  "lon": 113.5282463,
+  "tags": {
+    "alt_name": "南朗站;南朗火车站;Nanlang Railway Station",
+    "name": "南朗",
+    "name:en": "Nanlang",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7710011719,
+  "lat": 22.5467069,
+  "lon": 113.4282401,
+  "tags": {
+    "alt_name": "中山站;中山火车站;Zhongshan Railway Station",
+    "name": "中山",
+    "name:en": "Zhongshan",
+    "operator": "中国铁路广州局集团有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7710011720,
+  "lat": 22.6073119,
+  "lon": 113.2793078,
+  "tags": {
+    "alt_name": "东升站;东升火车站;Dongsheng Railway Station",
+    "name": "东升",
+    "name:en": "Dongsheng",
+    "operator": "中国铁路广州局集团有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7710011721,
+  "lat": 22.6505591,
+  "lon": 113.2645825,
+  "tags": {
+    "alt_name": "小榄站;小榄火车站;Xiaolan Railway Station",
+    "name": "小榄",
+    "name:en": "Xiaolan",
+    "operator": "中国铁路广州局集团有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7746602411,
+  "lat": 23.1347455,
+  "lon": 113.5984647,
+  "tags": {
+    "alt_name": "新塘南站;Xintang South;Xintang South Railway Station;Xintangnan Railway Station",
+    "int_name": "Xintang South",
+    "name": "新塘南",
+    "name:en": "Xintangnan",
+    "name:zh": "新塘南",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q11062219",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "phone": "+86 20 6137 7553",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "website": "https://wx.gzmtr.com:50443/#/stationResult?site=%E6%96%B0%E5%A1%98%E5%8D%97",
+    "wikidata": "Q79442270",
+    "wikipedia": "zh:新塘南站"
+  }
+},
+{
+  "type": "node",
+  "id": 8166487690,
+  "lat": 23.4566700,
+  "lon": 113.1430717,
+  "tags": {
+    "alt_name": "狮岭站;狮岭火车站;Shiling Railway Station",
+    "name": "狮岭",
+    "name:en": "Shiling",
+    "name:zh": "狮岭",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q104151250"
+  }
+},
+{
+  "type": "node",
+  "id": 8401353562,
+  "lat": 22.1071541,
+  "lon": 113.5360576,
+  "tags": {
+    "alt_name": "珠海长隆站;珠海长隆火车站;Zhuhaichanglong Railway Station",
+    "designation": "Zhuhai Airport Intercity Railway",
+    "name": "珠海长隆",
+    "name:en": "Zhuhaichanglong",
+    "name:zh": "珠海长隆",
+    "operator": "中国铁路广州局集团有限公司",
+    "platforms": "2",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q98445540",
+    "wikipedia": "zh:珠海長隆站"
+  }
+},
+{
+  "type": "node",
+  "id": 8736535210,
+  "lat": 23.2801454,
+  "lon": 113.2190133,
+  "tags": {
+    "addr:city": "广州市",
+    "addr:district": "白云区江高镇",
+    "addr:postcode": "510450",
+    "addr:province": "广东省",
+    "addr:street": "环镇东路",
+    "air_conditioning": "yes",
+    "changing_table": "yes",
+    "construction": "yes",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "layer": "-1",
+    "name": "江高",
+    "name:en": "Jianggao",
+    "name:zh": "江高",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-01-28",
+    "toilets": "yes",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8901179990,
+  "lat": 23.0050879,
+  "lon": 113.4868915,
+  "tags": {
+    "name": "广州莲花山",
+    "name:en": "Guangzhoulianhaushan",
+    "name:zh": "广州莲花山",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8901179991,
+  "lat": 23.0051403,
+  "lon": 113.4868797,
+  "tags": {
+    "name": "广州莲花山",
+    "name:en": "Guangzhoulianhaushan",
+    "name:zh": "广州莲花山",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8901179992,
+  "lat": 23.0054373,
+  "lon": 113.4868129,
+  "tags": {
+    "name": "广州莲花山",
+    "name:en": "Guangzhoulianhaushan",
+    "name:zh": "广州莲花山",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8901179993,
+  "lat": 23.0054957,
+  "lon": 113.4867998,
+  "tags": {
+    "name": "广州莲花山",
+    "name:en": "Guangzhoulianhaushan",
+    "name:zh": "广州莲花山",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8901184327,
+  "lat": 22.9768441,
+  "lon": 113.3604784,
+  "tags": {
+    "name": "东环",
+    "name:en": "Donghuan",
+    "name:zh": "东环",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2024-05-26",
+    "train": "yes",
+    "wikidata": "Q126116219",
+    "wikipedia": "zh:东环站"
+  }
+},
+{
+  "type": "node",
+  "id": 8901184328,
+  "lat": 22.9847281,
+  "lon": 113.4393530,
+  "tags": {
+    "name": "官桥北",
+    "name:en": "Guanqiaobei",
+    "name:zh": "官桥北",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2024-05-26",
+    "train": "yes",
+    "wikidata": "Q116910844",
+    "wikipedia": "zh:官桥北站"
+  }
+},
+{
+  "type": "node",
+  "id": 8901184329,
+  "lat": 23.0052819,
+  "lon": 113.4868479,
+  "tags": {
+    "name": "广州莲花山",
+    "name:en": "Guangzhoulianhuashan",
+    "name:zh": "广州莲花山",
+    "name:zh-Hans": "广州莲花山",
+    "name:zh-Hant": "廣州蓮花山",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "24518",
+    "start_date": "2024-05-26",
+    "train": "yes",
+    "wikidata": "Q116896536",
+    "wikipedia": "zh:广州莲花山站"
+  }
+},
+{
+  "type": "node",
+  "id": 8901184330,
+  "lat": 23.0232104,
+  "lon": 113.5689013,
+  "tags": {
+    "name": "麻涌",
+    "name:en": "Machong",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2024-05-26",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8901184364,
+  "lat": 22.9926925,
+  "lon": 113.3248275,
+  "tags": {
+    "name": "广州长隆",
+    "name:en": "Guangzhouchanglong",
+    "name:zh": "广州长隆",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2024-05-26",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q113231610",
+    "wikipedia": "zh:广州长隆站"
+  }
+},
+{
+  "type": "node",
+  "id": 8954286527,
+  "lat": 22.9924638,
+  "lon": 113.2702127,
+  "tags": {
+    "name": "番禺",
+    "name:en": "Panyu",
+    "name:zh": "番禺",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2024-05-26",
+    "train": "yes",
+    "wikidata": "Q107222589",
+    "wikipedia": "zh:番禺站"
+  }
+},
+{
+  "type": "node",
+  "id": 9195330004,
+  "lat": 22.9105960,
+  "lon": 113.6061830,
+  "tags": {
+    "name": "东莞港",
+    "name:en": "Dongguan Port",
+    "name:zh": "东莞港",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9195330008,
+  "lat": 23.2166847,
+  "lon": 112.6549780,
+  "tags": {
+    "name": "鼎湖东",
+    "name:en": "Dinghu East",
+    "name:zh": "鼎湖东",
+    "public_transport": "station",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 9195330012,
+  "lat": 23.1874040,
+  "lon": 112.9135497,
+  "tags": {
+    "name": "三水北",
+    "name:en": "Sanshui North",
+    "name:zh": "三水北",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "wikidata": "Q28415073",
+    "wikimedia_commons": "Category:Sanshuibei Railway Station",
+    "wikipedia": "en:Sanshui North railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 9195330013,
+  "lat": 23.1252848,
+  "lon": 112.9787683,
+  "tags": {
+    "name": "狮山",
+    "name:en": "Shishan",
+    "name:zh": "狮山",
+    "old_railway_operator": "中国铁路广州局集团有限公司",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "public_transport": "station",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 9195330015,
+  "lat": 22.4419789,
+  "lon": 113.5409425,
+  "tags": {
+    "name": "翠亨",
+    "name:en": "Cuiheng",
+    "public_transport": "station",
+    "railway": "station",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9196767920,
+  "lat": 23.1543456,
+  "lon": 114.4132051,
+  "tags": {
+    "alt_name": "小金口站;小金口火车站;Xiaojinkou Railway Station",
+    "name": "小金口",
+    "name:en": "Xiaojinkou",
+    "name:zh": "小金口",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "7323",
+    "start_date": "2016-03-30",
+    "train": "yes",
+    "wikidata": "Q15907890"
+  }
+},
+{
+  "type": "node",
+  "id": 9196767921,
+  "lat": 22.9902055,
+  "lon": 113.7699274,
+  "tags": {
+    "alt_name": "东城南站;Dongcheng South;Dongcheng South Railway Station;Dongchengnan Railway Station",
+    "name": "东城南",
+    "name:en": "Dongchengnan",
+    "name:zh": "东城南",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2017-12-28",
+    "train": "yes",
+    "wikidata": "Q15907890"
+  }
+},
+{
+  "type": "node",
+  "id": 9196767922,
+  "lat": 22.9937567,
+  "lon": 113.6537851,
+  "tags": {
+    "name": "道滘",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "owner": "广东珠三角城际轨道交通有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2017-12-28",
+    "wikidata": "Q15907890"
+  }
+},
+{
+  "type": "node",
+  "id": 9198249301,
+  "lat": 23.6560817,
+  "lon": 113.0607505,
+  "tags": {
+    "name": "清城",
+    "public_transport": "station",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 9198249302,
+  "lat": 23.6086625,
+  "lon": 113.0785404,
+  "tags": {
+    "name": "龙塘镇",
+    "name:en": "Longtangzhen",
+    "name:zh": "龙塘镇",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "public_transport": "station",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 9198249303,
+  "lat": 23.5519984,
+  "lon": 113.1247311,
+  "tags": {
+    "name": "银盏",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 9198249304,
+  "lat": 23.4261529,
+  "lon": 113.1698218,
+  "tags": {
+    "name": "乐同",
+    "name:en": "Letong",
+    "name:zh": "乐同",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 9198249305,
+  "lat": 23.3975564,
+  "lon": 113.3005230,
+  "tags": {
+    "name": "白云机场北",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 9198249306,
+  "lat": 23.4280279,
+  "lon": 113.2632333,
+  "tags": {
+    "name": "花山镇",
+    "name:en": "Huashanzhen",
+    "name:zh": "花山镇",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 9198249307,
+  "lat": 23.4287802,
+  "lon": 113.2317623,
+  "tags": {
+    "name": "花城街",
+    "name:en": "Huachengjie",
+    "name:zh": "花城街",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 9198249309,
+  "lat": 23.3798767,
+  "lon": 113.1973962,
+  "tags": {
+    "name": "花都",
+    "name:en": "Huadu",
+    "name:zh": "花都",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "wheelchair": "yes",
+    "wikidata": "Q102645309",
+    "wikimedia_commons": "Category:Huadu Railway Station",
+    "wikipedia": "en:Huadu railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 9330198476,
+  "lat": 23.7440433,
+  "lon": 113.0794097,
+  "tags": {
+    "name": "飞霞",
+    "name:en": "Feixia",
+    "name:zh": "飞霞",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2024-12-28",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9330198478,
+  "lat": 23.6953057,
+  "lon": 113.1277274,
+  "tags": {
+    "name": "洲心",
+    "name:en": "Zhouxin",
+    "name:zh": "洲心",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2024-12-28",
+    "train": "yes",
+    "wikidata": "Q131594167"
+  }
+},
+{
+  "type": "node",
+  "id": 9330198479,
+  "lat": 23.6727957,
+  "lon": 113.0842547,
+  "tags": {
+    "name": "燕湖",
+    "name:en": "Yanhu",
+    "name:zh": "燕湖",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2024-12-28",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9720919816,
+  "lat": 23.0393897,
+  "lon": 113.4377323,
+  "tags": {
+    "addr:city": "广州市",
+    "addr:district": "番禺区",
+    "addr:province": "广东省",
+    "name": "化龙南",
+    "name:en": "Hualongnan",
+    "name:zh": "化龙南",
+    "network": "琶洲支线",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10817239536,
+  "lat": 22.0869276,
+  "lon": 113.4397819,
+  "tags": {
+    "construction:railway": "station",
+    "name": "鹤洲南",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "construction",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11458372313,
+  "lat": 23.1940370,
+  "lon": 113.2405097,
+  "tags": {
+    "name": "广州白云",
+    "name:en": "Guangzhou Baiyun",
+    "name:yue": "廣州白雲",
+    "name:zh": "广州白云",
+    "name:zh-Hans": "广州白云",
+    "name:zh-Hant": "廣州白雲",
+    "operator": "中国铁路广州局集团有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "23475",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q112862260",
+    "wikipedia": "zh:广州白云站"
+  }
+},
+{
+  "type": "node",
+  "id": 11581097077,
+  "lat": 22.0151865,
+  "lon": 113.3724143,
+  "tags": {
+    "name": "珠海机场",
+    "name:en": "Zhuhai Airport Railway",
+    "name:zh": "珠海机场",
+    "name:zh-Hant": "珠海機場",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q124412763"
+  }
+},
+{
+  "type": "node",
+  "id": 11581097078,
+  "lat": 22.0425666,
+  "lon": 113.3982977,
+  "tags": {
+    "name": "三灶东",
+    "name:en": "Sanzaodong",
+    "name:zh": "三灶东",
+    "name:zh-Hant": "三灶東",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11581097079,
+  "lat": 22.1123598,
+  "lon": 113.4806099,
+  "tags": {
+    "description": "珠机城际铁路的高架车站，2024年2月26日起暂停运营",
+    "disused:railway": "station",
+    "end_date": "2024-02-26",
+    "name": "井湾",
+    "name:en": "Jingwan",
+    "name:zh": "井湾",
+    "name:zh-Hant": "井灣",
+    "note": "使用lifecycle prefix而非在name中使用文字描述来表述车站停运状态。参见 https://wiki.openstreetmap.org/wiki/Lifecycle_prefix",
+    "start_date": "2024-02-03",
+    "train": "yes",
+    "wikidata": "Q124412787",
+    "wikipedia": "zh:井湾站"
+  }
+},
+{
+  "type": "node",
+  "id": 11932116427,
+  "lat": 23.0119457,
+  "lon": 113.0624660,
+  "tags": {
+    "name": "张槎",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2024-05-26",
+    "train": "yes",
+    "wikidata": "Q115942039"
+  }
+},
+{
+  "type": "node",
+  "id": 11932116428,
+  "lat": 22.9651193,
+  "lon": 113.1235276,
+  "tags": {
+    "name": "顺德北",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2024-05-26",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11932116429,
+  "lat": 22.9551455,
+  "lon": 113.1728970,
+  "tags": {
+    "name": "北滘西",
+    "name:en": "Beijiao West Railway Station",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2024-05-26",
+    "train": "yes",
+    "wikidata": "Q112628530"
+  }
+},
+{
+  "type": "node",
+  "id": 11932116431,
+  "lat": 22.9721056,
+  "lon": 113.2333737,
+  "tags": {
+    "name": "陈村",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2024-05-26",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12387014249,
+  "lat": 23.3136986,
+  "lon": 113.3649713,
+  "tags": {
+    "alt_name": "太和",
+    "name": "帽峰山",
+    "name:en": "Maofengshan",
+    "name:zh": "帽峰山",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "24538",
+    "start_date": "2025-09-29",
+    "train": "yes",
+    "wikidata": "Q130528619",
+    "wikipedia": "zh:帽峰山站"
+  }
+},
+{
+  "type": "node",
+  "id": 12690215352,
+  "lat": 23.2275077,
+  "lon": 113.2329367,
+  "tags": {
+    "name": "白云湖",
+    "name:en": "Baiyunhu",
+    "name:zh": "白云湖",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12690215353,
+  "lat": 23.3317335,
+  "lon": 113.1959782,
+  "tags": {
+    "name": "神山",
+    "name:en": "Shenshan",
+    "name:zh": "神山",
+    "name:zh-Hans": "神山",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q134727564"
+  }
+},
+{
+  "type": "node",
+  "id": 12712336080,
+  "lat": 23.2504281,
+  "lon": 113.3499583,
+  "tags": {
+    "name": "大源",
+    "name:en": "Dayuan",
+    "name:zh": "大源",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q130528592"
+  }
+},
+{
+  "type": "node",
+  "id": 12712336081,
+  "lat": 23.1919600,
+  "lon": 113.3751032,
+  "tags": {
+    "name": "龙洞",
+    "name:en": "Longdong",
+    "name:zh": "龙洞",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12712336082,
+  "lat": 23.1199289,
+  "lon": 113.3730343,
+  "tags": {
+    "alt_name": "金融城",
+    "name": "科韵路",
+    "name:en": "Keyunlu",
+    "name:zh": "科韵路",
+    "operator": "广东城际铁路运营有限公司",
+    "phone": "+86 20 6134 4099",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12712336083,
+  "lat": 23.1030226,
+  "lon": 113.3631601,
+  "tags": {
+    "name": "琶洲",
+    "name:en": "Pazhou",
+    "name:zh": "琶洲",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12712336084,
+  "lat": 23.0412691,
+  "lon": 113.3584568,
+  "tags": {
+    "alt_name": "科学中心",
+    "name": "广州大学城",
+    "name:en": "Guangzhoudaxuecheng",
+    "name:zh": "广州大学城",
+    "operator": "广东城际铁路运营有限公司",
+    "operator:en": "Guangdong Intercity Railway Operation Co., Ltd.",
+    "operator:wikidata": "Q104443987",
+    "operator:zh": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12712336085,
+  "lat": 23.0216158,
+  "lon": 113.3190920,
+  "tags": {
+    "name": "大石东",
+    "name:en": "Dashidong",
+    "name:zh": "大石东",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12712348626,
+  "lat": 23.2172269,
+  "lon": 113.5963119,
+  "tags": {
+    "name": "永宁北",
+    "name:en": "Yongningbei",
+    "name:zh": "永宁北",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q116416561",
+    "wikipedia": "zh:永宁北站"
+  }
+},
+{
+  "type": "node",
+  "id": 12712348627,
+  "lat": 23.1828574,
+  "lon": 113.5852997,
+  "tags": {
+    "name": "永宁南",
+    "name:en": "Yongningnan",
+    "name:zh": "永宁南",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q116415636",
+    "wikipedia": "zh:永宁南站"
+  }
+},
+{
+  "type": "node",
+  "id": 12712348628,
+  "lat": 23.2870417,
+  "lon": 113.5861666,
+  "tags": {
+    "name": "镇龙",
+    "name:en": "Zhenlong",
+    "name:zh": "镇龙",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q116058854",
+    "wikipedia": "zh:镇龙站 (城际)"
+  }
+},
+{
+  "type": "node",
+  "id": 12712348629,
+  "lat": 23.3155206,
+  "lon": 113.5703904,
+  "tags": {
+    "construction": "yes",
+    "name": "新龙",
+    "name:en": "Xinlong",
+    "name:zh": "新龙",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q116817855",
+    "wikipedia": "zh:新龙站 (广州市)"
+  }
+},
+{
+  "type": "node",
+  "id": 12712348630,
+  "lat": 23.3673491,
+  "lon": 113.5336097,
+  "tags": {
+    "name": "佛塱",
+    "name:en": "Folang",
+    "name:zh": "佛塱",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q116817754",
+    "wikipedia": "zh:佛塱站"
+  }
+},
+{
+  "type": "node",
+  "id": 12712348631,
+  "lat": 23.3781985,
+  "lon": 113.4928113,
+  "tags": {
+    "name": "九佛",
+    "name:en": "Jiufo",
+    "name:zh": "九佛",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q116417103",
+    "wikipedia": "zh:九佛站"
+  }
+},
+{
+  "type": "node",
+  "id": 12712348632,
+  "lat": 23.3621050,
+  "lon": 113.4392861,
+  "tags": {
+    "name": "钟落潭东",
+    "name:en": "Zhongluotandong",
+    "name:zh": "钟落潭东",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q116817525",
+    "wikipedia": "zh:钟落潭东站"
+  }
+},
+{
+  "type": "node",
+  "id": 12712348633,
+  "lat": 23.3504053,
+  "lon": 113.3608537,
+  "tags": {
+    "name": "竹料",
+    "name:en": "Zhuliao",
+    "name:zh": "竹料",
+    "network": "珠三角城际",
+    "network:wikidata": "Q4121252",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "24527",
+    "start_date": "2025-09-29",
+    "train": "yes",
+    "wikidata": "Q116418481",
+    "wikipedia": "zh:竹料站 (城际)"
+  }
+},
+{
+  "type": "node",
+  "id": 12756930949,
+  "lat": 23.0690597,
+  "lon": 113.4039831,
+  "tags": {
+    "addr:city": "广州市",
+    "addr:district": "黄埔区",
+    "addr:province": "广东省",
+    "addr:street": "金洲南路",
+    "name": "深井",
+    "name:en": "Shenjing",
+    "name:zh": "深井",
+    "network": "珠三角城际",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q124542725",
+    "wikipedia": "zh:深井站 (广东城际)"
+  }
+},
+{
+  "type": "node",
+  "id": 14162436280,
+  "lat": 23.1826708,
+  "lon": 114.3752061,
+  "tags": {
+    "alt_name": "城际惠州北站",
+    "name": "惠州北（城际）",
+    "name:en": "Huizhoubei (Intercity)",
+    "name:zh": "惠州北（城际）",
+    "note": "站内主体由国铁运营，一部分由城际运营",
+    "official_name": "惠州北站",
+    "official_name:en": "Huizhoubei Railway Station",
+    "official_name:zh": "惠州北站",
+    "operator": "广东城际铁路运营有限公司",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "7324",
+    "train": "yes",
+    "wikidata": "Q85880107"
+  }
+}
+
+  ]
+}

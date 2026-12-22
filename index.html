@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="大湾区房租地图：区县、镇街、堂区租金，地铁、城际铁路与机场。">
+  <title>大湾区房租地图</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <main class="app" id="app">
+    <div id="map" class="map" role="application" aria-label="大湾区房租、地铁、城际与机场地图"></div>
+
+    <header class="topbar">
+      <a class="brand" id="brandHome" href="#" aria-label="回到大湾区全图">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="brand-name">大湾区房租地图</span>
+        <span class="brand-version">2026.09–11</span>
+      </a>
+
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10.5" cy="10.5" r="6.5"></circle>
+          <path d="M15.5 15.5 21 21"></path>
+        </svg>
+        <input id="searchInput" type="text" inputmode="search" autocomplete="off" spellcheck="false"
+          placeholder="搜城市、区县、镇街或地铁站" aria-label="搜索城市、区县、镇街或地铁站"
+          aria-controls="searchResults" aria-expanded="false">
+        <button id="searchClear" class="search-clear" type="button" aria-label="清空搜索" hidden>×</button>
+        <div id="searchResults" class="search-results" role="listbox" hidden></div>
+      </div>
+
+      <div class="top-actions">
+        <button id="openLayers" class="tool-btn" type="button" aria-expanded="false" aria-controls="layersPanel">图层</button>
+        <button id="openNotes" class="tool-btn" type="button">说明</button>
+      </div>
+    </header>
+
+    <section id="layersPanel" class="layers-panel" aria-label="图层控制" hidden>
+      <p class="panel-title">图层</p>
+      <label class="layer-row" for="toggleRent">
+        <input type="checkbox" id="toggleRent" checked>
+        <span class="switch" aria-hidden="true"></span>
+        <span class="layer-name">租金</span>
+        <span class="layer-count" id="rentCount"></span>
+      </label>
+      <label class="layer-row" for="toggleMetro">
+        <input type="checkbox" id="toggleMetro" checked>
+        <span class="switch" aria-hidden="true"></span>
+        <span class="layer-name">地铁线路</span>
+        <span class="layer-count" id="metroCount"></span>
+      </label>
+      <label class="layer-row" for="toggleIntercity">
+        <input type="checkbox" id="toggleIntercity" checked>
+        <span class="switch" aria-hidden="true"></span>
+        <span class="layer-name">城际铁路</span>
+        <span class="layer-count" id="intercityCount"></span>
+      </label>
+      <label class="layer-row" for="toggleStations">
+        <input type="checkbox" id="toggleStations" checked>
+        <span class="switch" aria-hidden="true"></span>
+        <span class="layer-name">地铁站点</span>
+        <span class="layer-count">放大显示</span>
+      </label>
+      <label class="layer-row" for="toggleAirports">
+        <input type="checkbox" id="toggleAirports" checked>
+        <span class="switch" aria-hidden="true"></span>
+        <span class="layer-name">机场</span>
+        <span class="layer-count" id="airportCount"></span>
+      </label>
+      <p class="panel-help">搜城市或点城市名进入城市视图，在左侧选线路；站点参考租金取所在区县/镇街均值。</p>
+    </section>
+
+    <section class="legend" id="legend" aria-label="租金图例">
+      <div class="legend-head"><span>房租</span><span>元 / ㎡ · 月</span></div>
+      <div class="legend-bar" id="legendBar" aria-hidden="true"></div>
+      <div class="legend-ticks" id="legendTicks" aria-hidden="true"></div>
+      <div class="legend-scale-note">颜色越深租金越高 · 非线性连续色阶</div>
+      <div class="legend-missing legend-estimate"><i aria-hidden="true"></i>虚线边界：城市均值估算</div>
+    </section>
+
+    <aside class="detail" id="detail" hidden aria-live="polite" aria-atomic="true"></aside>
+
+    <aside class="line-panel" id="linePanel" hidden aria-label="线路选择与站点租金">
+      <div class="line-panel-head">
+        <p class="eyebrow" id="lineKicker">选择线路</p>
+        <button id="linePanelClose" class="detail-close" type="button" aria-label="关闭线路面板">×</button>
+      </div>
+      <div class="line-tabs" id="lineTabs" role="tablist" aria-label="线路类型">
+        <button class="line-tab is-active" type="button" role="tab" data-line-tab="metro">地铁 <span id="metroTabCount"></span></button>
+        <button class="line-tab" type="button" role="tab" data-line-tab="rail">城际 <span id="railTabCount"></span></button>
+      </div>
+      <div class="line-panel-body" id="linePanelBody"></div>
+    </aside>
+
+    <footer class="map-credit">
+      © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>
+      · DataV.GeoAtlas · 中国房价行情 · 高德地铁图（原型）
+    </footer>
+  </main>
+
+  <dialog class="notes-dialog" id="notesDialog" aria-labelledby="notesTitle">
+    <div class="dialog-head">
+      <p class="eyebrow">DATA NOTES</p>
+      <form method="dialog">
+        <button class="dialog-close" type="submit" aria-label="关闭数据说明">×</button>
+      </form>
+    </div>
+    <h2 id="notesTitle">数据说明</h2>
+      <p class="dialog-sub">2026 年 9–11 月 · 原型 0.5</p>
+    <div class="dialog-body" id="notesBody"></div>
+    <div class="dialog-footer">
+      <span>下一步</span>
+      <p>下一步：接入房源级样本，替换站点的区县/镇街均值参考；并取得数据再分发许可。</p>
+    </div>
+  </dialog>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="data/map-data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
